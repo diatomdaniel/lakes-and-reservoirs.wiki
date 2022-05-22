@@ -9,6 +9,8 @@
 
 - [HILARRI](https://hydrosource.ornl.gov/dataset/hydropower-infrastructure-lakes-reservoirs-and-rivers-HILARRI)
 - [GrAND](https://globaldamwatch.org/grand/)
+- **[National Inventory of Dams](www.nid.usace.army.mil) (Includes dam/reservoir type and purpose!)** <-- Merge with LAGOS or 
+
 
 ## Spatial data
 

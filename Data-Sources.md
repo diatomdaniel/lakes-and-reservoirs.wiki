@@ -9,9 +9,10 @@
 
 - [HILARRI](https://hydrosource.ornl.gov/dataset/hydropower-infrastructure-lakes-reservoirs-and-rivers-HILARRI)
 - [GrAND](https://globaldamwatch.org/grand/)
-- **[National Inventory of Dams](www.nid.usace.army.mil) (Includes dam/reservoir type and purpose!)** <-- Merge with LAGOS or 
+- **[National Inventory of Dams](www.nid.usace.army.mil) (Includes dam/reservoir type and purpose!)** <-- Merge with LAGOS or NLA
 
 
 ## Spatial data
+- [GeoDAR](https://zenodo.org/record/6163413): location of over 22,000 dams and 21,000 reservoirs globally. No chemistry data, would need to merge with NLA, LAGOS, etc.
 
 

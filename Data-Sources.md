@@ -13,6 +13,7 @@
 
 
 ## Spatial data
-- [GeoDAR](https://zenodo.org/record/6163413): location of over 22,000 dams and 21,000 reservoirs globally. No chemistry data, would need to merge with NLA, LAGOS, etc.
+- [GeoDAR](https://zenodo.org/record/6163413): location of over 22,000 dams and 21,000 reservoirs globally. No chemistry data, would need to merge with NLA, LAGOS, etc. Includes reservoir volume estimated as V (in 10^6 m^3) = 0.678 *((A*h)^0.9229) where A = area in km2 and h = dam height in m. R = 0.92; if h was missing, V was estimated as V = 30.684*(A^0.9578), R = 0.80.
+
 
 
